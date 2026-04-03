@@ -1,0 +1,9 @@
+
+1;RueCollecte;2;100
+1;AvenueMontaigne;3;150
+2;Champelysee;4;200
+3; BirHakeim;4;100
+4;Passy;5;50
+3;Sextiusmichel;6;180
+5;arc2triomphe;6;120
+2;jsp;5;250

@@ -1,0 +1,7 @@
+// FICHIER TEXTE : graphe_HO3_Cas2.txt
+// Cas 2 : Graphe mixte avec 2 sommets déséquilibrés après conversion
+O:0;RueA;1;1
+O:1;RueB;2;1
+O:2;RueC;3;1
+O:3;RueD;0;1
+0;RueE;2;1

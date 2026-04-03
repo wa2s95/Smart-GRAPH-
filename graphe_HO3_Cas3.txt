@@ -1,0 +1,7 @@
+// FICHIER TEXTE : graphe_HO3_Cas3.txt
+// Cas 3 : Graphe mixte avec plusieurs déséquilibres après conversion
+O:0;RueA;1;1
+O:1;RueB;2;1
+O:2;RueC;3;1
+0;RueD;3;1
+1;RueE;3;1

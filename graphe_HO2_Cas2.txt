@@ -1,0 +1,10 @@
+// FICHIER TEXTE : graphe_HO2_Cas2.txt
+// Cas 2 : Exactement 2 sommets déséquilibrés
+// Sommet 0: in=1, out=2 (excès +1)
+// Sommet 1: in=2, out=1 (déficit -1)
+// Sommet 2: in=2, out=2 (équilibré)
+0;RueA;1;1
+0;RueB;2;1
+1;RueC;2;1
+2;RueD;0;1
+2;RueE;1;1

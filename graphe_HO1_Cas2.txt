@@ -1,0 +1,9 @@
+// FICHIER TEXTE : graphe_HO1_Cas2.txt
+// Cas 2 : Exactement 2 sommets de degré IMPAIR
+// Sommets : 0(2), 1(3), 2(2), 3(3)
+// Sommets impairs : 1 et 3
+0;RueA;1;1
+1;RueB;2;1
+2;RueC;3;1
+3;RueD;0;1
+1;RueE;3;1

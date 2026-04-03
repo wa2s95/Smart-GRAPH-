@@ -1,0 +1,9 @@
+Secteur;Voisins;Degre;Quantite
+S1;S2,S3;2;7
+S2;S1,S3,S4;3;6
+S3;S1,S2,S5;3;8
+S4;S2,S6;2;5
+S5;S3,S7;2;4
+S6;S4,S7,S8;3;9
+S7;S5,S6;2;6
+S8;S6;1;3

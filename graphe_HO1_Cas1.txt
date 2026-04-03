@@ -1,0 +1,11 @@
+// FICHIER TEXTE : graphe_HO1_Cas1.txt
+// Cas 1 : Tous les sommets de degré PAIR (graphe eulérien)
+// Sommets : 0(4), 1(2), 2(4), 3(2), 4(2), 5(2)
+0;RueA;1;1
+1;RueB;2;1
+2;RueC;3;1
+3;RueD;0;1
+0;RueE;4;1
+4;RueF;5;1
+5;RueG;2;1
+0;RueH;2;1

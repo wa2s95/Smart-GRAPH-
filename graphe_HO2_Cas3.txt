@@ -1,0 +1,12 @@
+// FICHIER TEXTE : graphe_HO2_Cas3.txt
+// Cas 3 : Plusieurs sommets déséquilibrés
+// Sommet 0: in=1, out=2
+// Sommet 1: in=2, out=1
+// Sommet 2: in=1, out=2
+// Sommet 3: in=2, out=1
+0;RueA;1;1
+0;RueB;2;1
+1;RueC;3;1
+2;RueD;3;1
+2;RueE;0;1
+3;RueF;0;1
